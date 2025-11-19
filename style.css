@@ -1,0 +1,41 @@
+/* ================= HERO VIDEO ================== */
+.video-hero {
+    position: relative;
+    height: 90vh;
+    overflow: hidden;
+}
+
+.video-bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5); /* dark overlay */
+}
+
+/* Gallery Hover Animation */
+#gallery img {
+    transition: 0.4s;
+}
+
+#gallery img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px #00eaff;
+}
+
+/* Navbar Brand Hover */
+.navbar-brand:hover {
+    color: #00eaff !important;
+}
+
+/* Responsive Text Hero */
+.video-hero .text-white h1 {
+    text-shadow: 0 0 20px #00eaff;
+}
